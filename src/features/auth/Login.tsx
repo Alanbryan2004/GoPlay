@@ -96,6 +96,7 @@ export default function Login() {
             </>
           )}
         </button>
+        <a href="/privacidade.html" className="inline-block mt-6 text-xs font-semibold text-red-700 underline underline-offset-4">Política de Privacidade</a>
       </div>
     </div>
   );
