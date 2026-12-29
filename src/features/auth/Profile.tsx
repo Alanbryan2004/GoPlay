@@ -346,6 +346,12 @@ export default function Profile() {
           </button>
         </form>
       </div>
+      <section className="mt-6 p-5 rounded-2xl border border-slate-200 bg-white space-y-3" aria-label="Privacidade e conta">
+        <h2 className="text-lg font-bold text-slate-900">Privacidade e conta</h2>
+        <a href="/privacidade.html" className="block text-sm font-semibold text-slate-700 underline underline-offset-4">Política de Privacidade</a>
+        <a href="/privacidade.html#exclusao" className="block text-sm font-semibold text-red-700 underline underline-offset-4">Solicitar exclusão da conta e dos dados</a>
+        <p className="text-xs text-slate-500">O pedido será atendido por e-mail, após a confirmação da sua identidade.</p>
+      </section>
     </div>
   );
 }
